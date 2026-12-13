@@ -23,6 +23,7 @@
     
         <table>
             <tr>
+                <!-- Pensar em mudar pra tirar todos os valores que não o preço venda, mas já que é pra administrador ver, talvez seja bom -->
                 <th>Índice</th>
                 <th>Vendedor </th>
                 <th>titulo</th>
