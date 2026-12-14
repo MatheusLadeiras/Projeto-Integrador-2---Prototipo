@@ -23,12 +23,12 @@
                 <input type="text" name="cpf" placeholder="Cpf" maxlength="11" value="<?= $usuario['cpf'] ?>" required>
                 <input type="email" name="email" placeholder="Email" value="<?= $usuario['email'] ?>" required>
                 <input type="password" name="hash_senha" placeholder="Senha" value="<?= $usuario['hash_senha'] ?>" required>
-                <input type="number" name="saldo_disponivel" placeholder="Saldo" value="<?= $usuario['saldo_disponivel'] ?>" required>
-                <input type="number" name="saldo_bloqueado" placeholder="Saldo Bloqueado" value="<?= $usuario['saldo_bloqueado'] ?>" required>
-                <input type="number" min="0" max="5" name="reputacao_vendas" placeholder="Reputação" value="<?= $usuario['reputacao_vendas'] ?>" required>
-                <select id="role" name="role" value="<?= $usuario['role']?>">
-                    <option value="ADMIN">Administrador</option>
-                    <option value="CLIENTE">Cliente</option>
+                <input type="number" name="saldo_disponivel" placeholder="Saldo" step="0.01" value="<?= $usuario['saldo_disponivel'] ?>" required>
+                <input type="number" name="saldo_bloqueado" placeholder="Saldo Bloqueado" step="0.01" value="<?= $usuario['saldo_bloqueado'] ?>" required>
+                <input type="number" min="0" max="5" name="reputacao_vendas" placeholder="Reputação" step="0.1" value="<?= $usuario['reputacao_vendas'] ?>" required>
+                <select id="role" name="role">
+                    <option value="ADMIN" <?= $usuario['role'] === 'ADMIN' ? 'selected' : '' ?>>Administrador</option>
+                    <option value="CLIENTE" <?= $usuario['role'] === 'CLIENTE' ? 'selected' : '' ?>>Cliente</option>
                 </select>
                 <div class="btn-box">
                     <button type="submit" class="btn" name="updateUser">Editar</button>
